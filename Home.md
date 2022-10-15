@@ -1,1 +1,1 @@
-Welcome to the angular-example wiki TEST
+Welcome to the angular-example wiki
